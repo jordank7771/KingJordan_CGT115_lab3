@@ -7,8 +7,8 @@ numB = input("Type another integer: ")
 numB = int(numB)
 
 ans1 = solveSlope(numA, numB)
-print("x = : " + str(ans1))
+print("x = " + str(ans1))
 
 ans2 = solveQuad(numA, numB)
-print("C =: " + str(ans2))
+print("C = " + str(ans2))
 

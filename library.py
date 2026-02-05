@@ -2,7 +2,8 @@ import math
 
 def solveSlope(a, b):
 # A * x + B = 0
-    b *= -1
+    float(b)
+    b *= -1.0
     b /= a
 
 #Returns x
